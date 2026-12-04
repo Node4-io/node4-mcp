@@ -6,14 +6,17 @@
   "websiteUrl": "https://node4.io/docs/mcp",
   "repository": {
     "url": "https://github.com/Node4-io/node4-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1483084471"
   },
   "version": "1.0.0",
   "icons": [
     {
       "src": "https://node4.io/android-chrome-512x512.9f8d6961.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
