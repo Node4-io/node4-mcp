@@ -10,7 +10,7 @@ The Node4 connector links Claude, Cursor, ChatGPT, VS Code or any MCP client to 
 
 Full documentation: https://node4.io/docs/mcp
 
-This repository holds the connector's client configuration and listing files. The connector itself is a hosted service run by Node4 at the URL above; there is nothing to install or run.
+This repository holds the connector's client configuration and listing files. The connector itself is a hosted service run by Node4 at the URL above, so there is nothing to download, build or run: setting it up means adding that URL to your MCP client as a remote server and signing in, as shown below. Step-by-step setup for coding agents such as Cline is in [llms-install.md](llms-install.md).
 
 ## What the connector does
 
