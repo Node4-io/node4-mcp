@@ -4,7 +4,14 @@ Node4 is a hosted remote MCP server. There is nothing to download, build or run,
 
 ## Configuration
 
-Add this entry under `mcpServers` in Cline's MCP settings file (`cline_mcp_settings.json`). Keep any servers already there.
+Add this entry under `mcpServers` in Cline's MCP settings file, `cline_mcp_settings.json`. Keep any servers already there.
+
+Where that file is:
+
+- Cline 4 and later: `~/.cline/data/settings/cline_mcp_settings.json` (on Windows `%USERPROFILE%\.cline\data\settings\cline_mcp_settings.json`). This is the file Cline 4 reads; an entry written anywhere else does not appear in the MCP Servers panel.
+- Cline 3: `cline_mcp_settings.json` under the extension's global storage, `saoudrizwan.claude-dev/settings/`, inside the VS Code user data folder.
+
+If you cannot tell which version is running, check whether `~/.cline/data/settings/` exists; if it does, use that file. After saving, the server appears in the Cline panel under MCP Servers, Installed.
 
 ```json
 {
