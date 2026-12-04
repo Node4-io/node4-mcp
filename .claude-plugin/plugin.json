@@ -1,0 +1,20 @@
+{
+  "name": "node4",
+  "version": "1.0.0",
+  "description": "Ask Claude about your Node4 proxies, connection limits, bandwidth, plans and invoices. Sign in with Node4; read-only unless you allow changes.",
+  "author": {
+    "name": "Node4",
+    "email": "hello@node4.io",
+    "url": "https://node4.io"
+  },
+  "homepage": "https://node4.io/docs/mcp",
+  "repository": "https://github.com/Node4-io/node4-mcp",
+  "license": "MIT",
+  "keywords": ["node4", "proxies", "mcp", "connector"],
+  "mcpServers": {
+    "node4": {
+      "type": "http",
+      "url": "https://node4.io/mcp"
+    }
+  }
+}

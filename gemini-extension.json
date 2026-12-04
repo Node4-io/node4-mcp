@@ -1,0 +1,10 @@
+{
+  "name": "node4",
+  "version": "1.0.0",
+  "description": "Ask about your Node4 proxies, connection limits, bandwidth, plans and invoices.",
+  "mcpServers": {
+    "node4": {
+      "httpUrl": "https://node4.io/mcp"
+    }
+  }
+}

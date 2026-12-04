@@ -1,0 +1,15 @@
+{
+  "name": "node4",
+  "displayName": "Node4",
+  "version": "1.0.0",
+  "description": "Ask about your Node4 proxies, connection limits, bandwidth, plans and invoices from Cursor.",
+  "author": {
+    "name": "Node4",
+    "email": "hello@node4.io"
+  },
+  "homepage": "https://node4.io/docs/mcp",
+  "repository": "https://github.com/Node4-io/node4-mcp",
+  "license": "MIT",
+  "keywords": ["node4", "proxies", "mcp"],
+  "logo": "logo.png"
+}
