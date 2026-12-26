@@ -4,7 +4,7 @@
 
 Ask your AI assistant about your Node4 account.
 
-The Node4 connector links Claude, Cursor, ChatGPT, VS Code or any MCP client to your account. Ask about your proxies, connection limit, bandwidth, plan and invoices in plain language. You sign in with Node4, so there is no API key to copy.
+The Node4 connector links Claude, Cursor, ChatGPT, VS Code or any MCP client to your account. Test your proxies on a site, find out why one fails, and ask about your connection limit, bandwidth, plan and invoices in plain language. You sign in with Node4, so there is no API key to copy.
 
 **Connector URL:** `https://node4.io/mcp`
 
@@ -16,7 +16,7 @@ This repository holds the connector's client configuration and listing files. Th
 
 The connector is a remote MCP server at https://node4.io/mcp. MCP (Model Context Protocol) is the open standard AI assistants use to reach outside tools. Once it is connected, your assistant reads your Node4 account directly, so you ask a question instead of copying figures out of the dashboard.
 
-Answers come from your live account: open connections against your limit, bandwidth by day, connection strings with country, city and session targeting ready to paste, renewal dates and invoices. Every request runs through the same checks as the Node4 API, so the assistant sees exactly what your account allows.
+Answers come from your live account: open connections against your limit, bandwidth by day, connection strings with country, city and session targeting ready to paste, renewal dates and invoices. It can also send real test requests through your proxies, to a site you name, and find out why something stopped working. Every request runs through the same checks as the Node4 API, so the assistant sees exactly what your account allows.
 
 Read access is the default. Changes, such as adding an allowed IP or creating a proxy login, happen only when you allow them while connecting.
 
@@ -107,6 +107,8 @@ Any other client that supports remote MCP servers with OAuth sign-in connects th
 
 Ask in your own words. A few that work well:
 
+- Test my proxies on example.com and tell me which ones get through.
+- My proxies return error 407. What is wrong?
 - Am I hitting my connection limit this week?
 - How much bandwidth did I use in the last 30 days, and where will I end the month?
 - Give me a Python requests snippet for a residential proxy in Chicago with a sticky session.
@@ -129,6 +131,7 @@ When you connect, Node4 shows a page that names the app, the account it will con
 - Your bandwidth and connection usage
 - Your plans, renewal dates, invoices and orders
 - Your profile, notifications and support tickets
+- Test requests through your own proxies, when you ask for a test (they use a little of your bandwidth)
 
 **Only if you tick Also allow it to make changes**
 

@@ -2,14 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.node4/mcp",
   "title": "Node4",
-  "description": "Ask your AI assistant about your Node4 proxies, connection limits, bandwidth, plans and invoices.",
+  "description": "Test your Node4 proxies, find out why one fails, and check limits, bandwidth and invoices.",
   "websiteUrl": "https://node4.io/docs/mcp",
   "repository": {
     "url": "https://github.com/Node4-io/node4-mcp",
     "source": "github",
     "id": "1483084471"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "icons": [
     {
       "src": "https://node4.io/android-chrome-512x512.9f8d6961.png",
